@@ -3,3 +3,7 @@
 # Descripción
 
 Estudiante de octavo semestre de ingeneria de sitemas
+
+# Experiencia
+
+dandod cursos de git
