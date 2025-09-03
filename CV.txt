@@ -6,5 +6,9 @@ Estudiante de octavo semestre de ingeneria de sitemas
 
 # Experiencia
 
-- dando cursos de git
-- creando ramas
+dandod cursos de git
+
+# Cursos
+
+- Curso en git
+- inteligencia de datos
